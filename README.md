@@ -1,8 +1,8 @@
 # Deepfake Detection Tool
 
 - **Full name:** Sanjana G
-- **CodTech Intern ID:** `[Enter your CodTech ID before submission]`
-- **Internship duration:** `[Enter the number of weeks]`
+- **CodTech Intern ID:** CIS814
+- **Internship duration:** 4 weeks
 - **Project name:** Deepfake Detection Tool
 
 **CodTech Data Science Internship · Task 1 · Sanjana G**
